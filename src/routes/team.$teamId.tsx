@@ -648,7 +648,7 @@ function TeamPage() {
                   type="submit" 
                   disabled={isJoining || !joinMemberName.trim() || !joinMemberColor} 
                   className="w-full"
-                  trackaton-on-click="team-join-submit"
+                  data-umami-event="team-join-submit"
                 >
                   {isJoining ? 'Joining...' : 'Join Team'}
                 </Button>
@@ -733,7 +733,7 @@ function TeamPage() {
                 className="hover:bg-muted/50 transition-all rounded-lg flex-shrink-0 p-2"
                 aria-label="Copy team link"
                 title="Copy team link"
-                trackaton-on-click="team-share-link"
+                data-umami-event="team-share-link"
               >
                 <Share2 className="h-6 w-6 sm:h-8 sm:w-8 lg:h-10 lg:w-10" />
               </Button>
@@ -748,7 +748,7 @@ function TeamPage() {
               onClick={() => setShowHelpDialog(true)}
               className="min-h-[44px] min-w-[44px] hover:bg-muted/50 transition-all rounded-full border-0 p-0"
               aria-label="Help"
-              trackaton-on-click="team-help-dialog"
+              data-umami-event="team-help-dialog"
             >
               <HelpCircle className="h-5 w-5" />
             </Button>
@@ -792,7 +792,7 @@ function TeamPage() {
                   tabIndex={0}
                   aria-label={`Notify ${member.name}`}
                   title={`Click to notify ${member.name}`}
-                  trackaton-on-click="team-notify-member"
+                  data-umami-event="team-notify-member"
                 >
                   <CardContent 
                     className="pt-6 pb-6 px-6 flex-1 flex flex-col justify-center relative group/card"
@@ -883,7 +883,7 @@ function TeamPage() {
                           }}
                           aria-label={`Edit ${member.name}`}
                           title={`Edit ${member.name}`}
-                          trackaton-on-click="team-edit-member"
+                          data-umami-event="team-edit-member"
                         >
                           <Pencil className="h-4 w-4" />
                         </Button>
@@ -897,7 +897,7 @@ function TeamPage() {
                           }}
                           aria-label={`Delete ${member.name}`}
                           title={`Delete ${member.name}`}
-                          trackaton-on-click="team-delete-member"
+                          data-umami-event="team-delete-member"
                         >
                           <Trash2 className="h-4 w-4" />
                         </Button>
